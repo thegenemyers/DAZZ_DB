@@ -18,7 +18,7 @@
 #include <unistd.h>
 #include <math.h>
 
-static char *Usage = "<genlen:double> [-U] [-b<double(.5)>] [-w<int(80)>] [-r<int>]";
+static char *Usage = "<genlen_in_Mbp:double> [-U] [-b<double(.5)>] [-w<int(80)>] [-r<int>]";
 
 static int    GENOME;     // -g option * 1Mbp
 static double BIAS;       // -b option

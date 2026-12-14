@@ -41,7 +41,7 @@
 #include <unistd.h>
 #include <math.h>
 
-#define PACBIO
+#define ILLUMINA
 
 #include "DB.h"
 
@@ -69,7 +69,7 @@ static FILE  *MAP;        // -M option
 #define DEL_RATE  .20000  // deletion rate
 #define IDL_RATE  .93333  // insert + delete rate
 
-#elif ILLUMINA
+#elif defined(ILLUMINA)
 
 #define INS_RATE  .1  // insert rate (for Illumina data)
 #define DEL_RATE  .1  // deletion rate
